@@ -1,0 +1,17 @@
+# Maven target folder
+/target/
+
+# IDE files
+/.idea/
+/*.iml
+/.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables / secrets
+.env
+
+# Logs
+*.log
